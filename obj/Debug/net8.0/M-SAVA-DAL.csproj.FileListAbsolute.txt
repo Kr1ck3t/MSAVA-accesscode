@@ -1,0 +1,15 @@
+/home/andrew/C#-Projects/markos-code/MSAVA/M-SAVA-DAL/bin/Debug/net8.0/M-SAVA-DAL.deps.json
+/home/andrew/C#-Projects/markos-code/MSAVA/M-SAVA-DAL/bin/Debug/net8.0/M-SAVA-DAL.runtimeconfig.json
+/home/andrew/C#-Projects/markos-code/MSAVA/M-SAVA-DAL/bin/Debug/net8.0/M-SAVA-DAL.dll
+/home/andrew/C#-Projects/markos-code/MSAVA/M-SAVA-DAL/bin/Debug/net8.0/M-SAVA-DAL.pdb
+/home/andrew/C#-Projects/markos-code/MSAVA/M-SAVA-DAL/obj/Debug/net8.0/M-SAVA-DAL.csproj.AssemblyReference.cache
+/home/andrew/C#-Projects/markos-code/MSAVA/M-SAVA-DAL/obj/Debug/net8.0/M-SAVA-DAL.GeneratedMSBuildEditorConfig.editorconfig
+/home/andrew/C#-Projects/markos-code/MSAVA/M-SAVA-DAL/obj/Debug/net8.0/M-SAVA-DAL.AssemblyInfoInputs.cache
+/home/andrew/C#-Projects/markos-code/MSAVA/M-SAVA-DAL/obj/Debug/net8.0/M-SAVA-DAL.AssemblyInfo.cs
+/home/andrew/C#-Projects/markos-code/MSAVA/M-SAVA-DAL/obj/Debug/net8.0/M-SAVA-DAL.csproj.CoreCompileInputs.cache
+/home/andrew/C#-Projects/markos-code/MSAVA/M-SAVA-DAL/obj/Debug/net8.0/M-SAVA-DAL.sourcelink.json
+/home/andrew/C#-Projects/markos-code/MSAVA/M-SAVA-DAL/obj/Debug/net8.0/M-SAVA-DAL.dll
+/home/andrew/C#-Projects/markos-code/MSAVA/M-SAVA-DAL/obj/Debug/net8.0/refint/M-SAVA-DAL.dll
+/home/andrew/C#-Projects/markos-code/MSAVA/M-SAVA-DAL/obj/Debug/net8.0/M-SAVA-DAL.pdb
+/home/andrew/C#-Projects/markos-code/MSAVA/M-SAVA-DAL/obj/Debug/net8.0/M-SAVA-DAL.genruntimeconfig.cache
+/home/andrew/C#-Projects/markos-code/MSAVA/M-SAVA-DAL/obj/Debug/net8.0/ref/M-SAVA-DAL.dll
